@@ -1,0 +1,10 @@
+name = "baca-manga"
+main = "src/worker.js"
+compatibility_date = "2025-06-01"
+
+# File app (HTML, JS, CSS, ikon) disajikan dari folder public/.
+# Request ke /api/* dan /img tidak cocok dengan file mana pun,
+# jadi otomatis diteruskan ke src/worker.js.
+[assets]
+directory = "./public"
+binding = "ASSETS"

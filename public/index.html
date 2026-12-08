@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e0e11">
+
+  <!-- Supaya tampil layar penuh seperti app saat dibuka dari Home Screen iPhone -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Baca Manga">
+  <link rel="apple-touch-icon" href="/icons/icon-180.png">
+
+  <link rel="icon" type="image/png" href="/icons/icon-192.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Baca Manga</title>
+</head>
+<body>
+  <main id="view"></main>
+
+  <nav class="tabbar" aria-label="Navigasi utama">
+    <a href="#/library" data-tab="library">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H9v18H5.5A1.5 1.5 0 0 1 4 19.5v-15Zm7-1.5h7.5A1.5 1.5 0 0 1 20 4.5v15a1.5 1.5 0 0 1-1.5 1.5H11V3Z"/></svg>
+      <span>Pustaka</span>
+      <b class="tab-badge" id="tab-badge" hidden></b>
+    </a>
+    <a href="#/search" data-tab="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 0 1 5.96 12.06l4.24 4.23-1.42 1.42-4.23-4.24A7.5 7.5 0 1 1 10.5 3Zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11Z"/></svg>
+      <span>Cari</span>
+    </a>
+    <a href="#/settings" data-tab="settings">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7Zm8.4 2.1-1.9-.4a6.9 6.9 0 0 0-.7-1.7l1.1-1.6-1.8-1.8-1.6 1.1c-.5-.3-1.1-.6-1.7-.7l-.4-1.9h-2.6l-.4 1.9c-.6.1-1.2.4-1.7.7L7 5.1 5.2 6.9l1.1 1.6c-.3.5-.6 1.1-.7 1.7l-1.9.4v2.6l1.9.4c.1.6.4 1.2.7 1.7l-1.1 1.6L7 18.9l1.6-1.1c.5.3 1.1.6 1.7.7l.4 1.9h2.6l.4-1.9c.6-.1 1.2-.4 1.7-.7l1.6 1.1 1.8-1.8-1.1-1.6c.3-.5.6-1.1.7-1.7l1.9-.4v-2.6Z"/></svg>
+      <span>Pengaturan</span>
+    </a>
+  </nav>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

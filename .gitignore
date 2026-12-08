@@ -1,0 +1,6 @@
+# Data lokal Wrangler (berisi info akun Cloudflare), jangan di-upload
+.wrangler/
+node_modules/
+.dev.vars
+.env
+.DS_Store
